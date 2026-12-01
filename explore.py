@@ -18,4 +18,13 @@ print(south.head())
 
 print('\nex3')
 
+top_5 = df.sort_values('revenue', ascending=False).head(5)
+print(top_5)
+
+
+print('\nex4')
+
+big_south = df[(df['region'] == 'South') & (df['revenue'] > 100000)]
+print('big south row count:', len(big_south))
+print(big_south.head())
 
