@@ -28,3 +28,20 @@ big_south = df[(df['region'] == 'South') & (df['revenue'] > 100000)]
 print('big south row count:', len(big_south))
 print(big_south.head())
 
+print('\nex5')
+
+df['per_unit'] = df['revenue'] / df['quantity']
+print(df.head())
+print('mean per unit:', df['per_unit'].mean())
+
+print('\nex6')
+
+print('unique regions:', df['region'].unique())
+print('region value counts:\n', df['region'].value_counts())
+
+print('\nex7')
+subset_df = df[['region', 'product', 'revenue']]
+print('subset shape:', subset_df.shape)
+
+
+
