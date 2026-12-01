@@ -43,5 +43,12 @@ print('\nex7')
 subset_df = df[['region', 'product', 'revenue']]
 print('subset shape:', subset_df.shape)
 
+print('\nex8')
+df.to_csv('data/exported.csv', index=False)
+print('saved data/exported.csv successfully')
+
+
+
+
 
 
